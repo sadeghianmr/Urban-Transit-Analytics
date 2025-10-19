@@ -1,0 +1,13 @@
+# For data handling and web requests
+pandas
+requests
+
+# For connecting to PostgreSQL
+sqlalchemy
+psycopg2-binary
+
+# For managing environment variables
+python-dotenv
+
+# For parsing live GTFS-Realtime data
+gtfs-realtime-bindings
